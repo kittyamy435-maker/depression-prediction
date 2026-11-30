@@ -1,0 +1,11 @@
+﻿特征名,重要性
+Health_condition_Critical,0.2816497762828776
+Health_condition_Good,0.14306574859792492
+Health_condition_Normal,0.1321956165366895
+Health_condition_Abnormal,0.130277400941661
+Relationship_status_Single,0.06224829825564463
+Relationship_status_In a Relationship,0.036826411048349265
+CGPA,0.03649343019510936
+Cost_without_study,0.028326929538296523
+Current_semester,0.023211607461956704
+Marital_status_Unmarried,0.020063655901673607
