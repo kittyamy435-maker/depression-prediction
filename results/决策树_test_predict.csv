@@ -1,0 +1,885 @@
+﻿Gender,Age,Family_background,Relationship_status,Marital_status,Living_style,Current_semester,CGPA,friend_circle,Health_condition,Cost_without_study,Home_division,y_true,y_pred,y_pred_prob
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,7,3.46,Yes,Normal,14625,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,4,3.78,No,Critical,13619,Rajshahi,1,1,1.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.6,Yes,Normal,4927,Rajshahi,0,0,0.0
+Female,20,Middle class,Single,Unmarried,Bachelor,3,3.7,Yes,Good,12684,Khulna,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.22,Yes,Good,9900,Dhaka,0,0,0.0
+Male,27,Middle class,Complicated,Separated,Bachelor,12,3.37,No,Normal,17704,Barisal,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,4,3.49,Yes,Normal,4650,Mymensingh,0,0,0.0
+Female,21,Middle class,Single,Separated,Bachelor,3,3.86,Yes,Normal,15259,Rajshahi,0,0,0.0
+Female,22,Middle class,In a Relationship,Married,Bachelor,4,3.67,Yes,Critical,19242,Dhaka,1,1,1.0
+Male,21,Middle class,Single,Unmarried,Bachelor,4,3.88,Yes,Good,10000,Dhaka,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,7,3.1,Yes,Good,6800,Sylhet,0,0,0.0
+Female,23,Lower Middle class,In a Relationship,Unmarried,Bachelor,7,3.76,No,Normal,8000,Barisal,0,0,0.0
+Male,21,Rich class,Single,Unmarried,Bachelor,4,2.91,No,Normal,5400,Barisal,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.41,Yes,Critical,8000,Dhaka,1,1,1.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,7,3.62,No,Critical,4600,Rajshahi,1,1,1.0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,2,3.92,Yes,Normal,18772,Chittagong,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,2.92,Yes,Good,5300,Rajshahi,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,5,3.73,Yes,Normal,2625,Rangpur,0,0,0.0
+Female,27,Middle class,Single,Married,Bachelor,11,3.32,Yes,Critical,13212,Rangpur,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Family,10,3.47,Yes,Good,12641,Chittagong,0,0,0.0
+Female,26,Rich class,In a Relationship,Married,Family,8,3.12,Yes,Good,11000,Barisal,0,0,0.0
+Male,23,Lower Middle class,In a Relationship,Unmarried,Bachelor,3,3.15,No,Abnormal,4501,Khulna,0,0,0.0
+Female,27,Rich class,Single,Unmarried,Bachelor,8,3.56,Yes,Good,22250,Mymensingh,0,0,0.0
+Female,21,Rich class,Single,Unmarried,Family,5,3.5,No,Normal,29231,Chittagong,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,4,3.92,Yes,Good,12000,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,6,3.43,No,Critical,12094,Barisal,1,1,1.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.78,Yes,Normal,17100,Khulna,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.78,Yes,Normal,4300,Dhaka,0,0,0.0
+Male,19,Middle class,In a Relationship,Unmarried,Bachelor,4,3.44,No,Normal,19112,Mymensingh,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,5,3.17,Yes,Normal,5100,Barisal,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,2.87,Yes,Abnormal,8500,Dhaka,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,9,3.96,Yes,Abnormal,6900,Dhaka,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Family,4,3.34,Yes,Good,6500,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Separated,Bachelor,3,3.2,Yes,Normal,10850,Khulna,0,0,0.0
+Male,22,Lower Middle class,Single,Married,Bachelor,4,3.8,No,Abnormal,8532,Rajshahi,0,0,0.0
+Female,24,Middle class,Single,Unmarried,Family,7,3.15,Yes,Critical,19757,Dhaka,1,1,1.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,10,3.61,Yes,Good,5250,Mymensingh,0,0,0.0
+Male,26,Middle class,Complicated,Unmarried,Family,8,3.49,No,Critical,12139,Khulna,1,1,1.0
+Female,26,Middle class,Complicated,Married,Bachelor,10,3.9,Yes,Normal,14500,Chittagong,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,3.6,Yes,Good,7900,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,8,2.89,Yes,Critical,15691,Sylhet,1,1,1.0
+Female,22,Middle class,Single,Unmarried,Bachelor,8,3.43,Yes,Critical,10113,Chittagong,1,1,1.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,7,3.88,Yes,Good,9856,Khulna,0,0,0.0
+Female,24,Middle class,In a Relationship,Married,Family,5,3.33,Yes,Abnormal,17880,Rajshahi,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,7,3.89,Yes,Abnormal,2500,Rangpur,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,10,3.29,Yes,Good,3650,Mymensingh,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,2.95,No,Normal,9300,Dhaka,1,1,1.0
+Male,24,Rich class,Single,Unmarried,Bachelor,5,3.47,No,Abnormal,28761,Sylhet,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,2,2.66,No,Normal,7800,Dhaka,0,0,0.0
+Female,18,Lower Middle class,Single,Unmarried,Family,3,3.12,Yes,Critical,9257,Khulna,1,1,1.0
+Male,25,Middle class,Single,Unmarried,Bachelor,3,3.59,No,Good,4787,Sylhet,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Family,6,3.28,Yes,Normal,9300,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.37,Yes,Good,3300,Dhaka,0,0,0.0
+Female,22,Rich class,Single,Married,Bachelor,5,3.25,Yes,Good,25000,Dhaka,0,0,0.0
+Male,21,Middle class,Single,Married,Bachelor,8,3.0,Yes,Abnormal,13389,Rangpur,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Family,2,3.86,Yes,Critical,9500,Mymensingh,1,1,1.0
+Female,21,Middle class,Single,Unmarried,Family,5,3.75,No,Good,13457,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,4,2.7,Yes,Normal,8300,Dhaka,0,0,0.0
+Female,28,Middle class,In a Relationship,Unmarried,Bachelor,12,3.7,Yes,Normal,17000,Mymensingh,0,0,0.0
+Female,26,Rich class,In a Relationship,Married,Family,2,3.0,Yes,Good,12549,Dhaka,0,0,0.0
+Female,22,Middle class,Single,Unmarried,Bachelor,6,3.9,No,Abnormal,18917,Khulna,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,3.12,Yes,Normal,5600,Barisal,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,7,3.1,Yes,Normal,7800,Sylhet,0,0,0.0
+Female,21,Middle class,Single,Unmarried,Bachelor,4,3.78,Yes,Good,14053,Rajshahi,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,7,3.33,Yes,Abnormal,13000,Dhaka,0,0,0.0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,5,3.35,Yes,Critical,18911,Barisal,1,1,1.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,5,3.0,No,Normal,6505,Dhaka,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,6,3.62,Yes,Normal,8200,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,2.97,Yes,Abnormal,6800,Dhaka,1,1,1.0
+Male,26,Middle class,Single,Married,Family,11,3.73,Yes,Critical,13580,Barisal,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,7,3.86,Yes,Critical,5500,Chittagong,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,3,3.3,Yes,Normal,9200,Dhaka,0,0,0.0
+Female,18,Lower Middle class,In a Relationship,Married,Family,5,3.6,No,Normal,3900,Barisal,0,0,0.0
+Male,28,Middle class,Single,Unmarried,Bachelor,5,3.59,Yes,Normal,4886,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,2.74,Yes,Good,8800,Sylhet,0,0,0.0
+Female,22,Rich class,Single,Married,Bachelor,3,3.88,Yes,Critical,29027,Rajshahi,1,1,1.0
+Female,20,Middle class,Single,Unmarried,Bachelor,3,3.88,Yes,Normal,13834,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.78,Yes,Normal,7900,Dhaka,0,0,0.0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.6,Yes,Good,4895,Rajshahi,0,0,0.0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,3,4.0,Yes,Normal,10965,Rajshahi,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,6,3.67,Yes,Normal,4000,Rangpur,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,4.0,Yes,Good,3787,Dhaka,0,0,0.0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,2,4.0,Yes,Normal,14556,Rajshahi,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Bachelor,5,3.75,No,Good,5000,Chittagong,0,0,0.0
+Male,20,Middle class,Complicated,Unmarried,Family,3,3.12,No,Good,11895,Rajshahi,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,3,3.33,Yes,Good,3460,Dhaka,0,0,0.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,4,3.0,Yes,Good,6369,Dhaka,0,0,0.0
+Female,23,Lower Middle class,Complicated,Unmarried,Family,7,3.7,Yes,Good,5474,Chittagong,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,1,3.25,No,Abnormal,988,Rangpur,1,1,1.0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,5,3.0,No,Normal,13312,Chittagong,0,0,0.0
+Female,21,Middle class,In a Relationship,Married,Family,4,3.8,Yes,Normal,10991,Khulna,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.79,Yes,Normal,19668,Khulna,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,6,3.18,No,Critical,17668,Rajshahi,1,1,1.0
+Male,20,Middle class,Single,Unmarried,Bachelor,2,3.7,No,Critical,11548,Sylhet,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.5,Yes,Normal,12600,Dhaka,0,0,0.0
+Female,21,Middle class,Single,Unmarried,Bachelor,2,3.67,Yes,Normal,18524,Dhaka,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,4,3.28,Yes,Good,26589,Sylhet,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,2,2.73,No,Critical,18035,Sylhet,1,1,1.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,3,2.75,Yes,Critical,11866,Rajshahi,1,1,1.0
+Male,26,Rich class,In a Relationship,Unmarried,Bachelor,5,3.6,Yes,Abnormal,23850,Rajshahi,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,2,3.09,Yes,Critical,9200,Khulna,1,1,1.0
+Female,24,Rich class,In a Relationship,Unmarried,Family,2,3.2,Yes,Abnormal,23739,Barisal,0,0,0.0
+Female,20,Lower Middle class,In a Relationship,Unmarried,Bachelor,3,3.27,Yes,Good,15000,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,2,3.53,No,Normal,8800,Mymensingh,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.04,Yes,Good,1500,Dhaka,0,0,0.0
+Female,20,Rich class,In a Relationship,Unmarried,Bachelor,5,2.4,No,Normal,25323,Mymensingh,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,4,3.22,Yes,Normal,7500,Dhaka,0,0,0.0
+Female,22,Rich class,Single,Married,Family,7,4.0,Yes,Normal,11000,Khulna,0,0,0.0
+Male,28,Lower Middle class,In a Relationship,Separated,Family,10,3.58,No,Abnormal,6288,Barisal,0,0,0.0
+Female,28,Middle class,In a Relationship,Unmarried,Bachelor,9,3.09,No,Abnormal,16000,Dhaka,1,0,0.0
+Female,23,Middle class,In a Relationship,Married,Bachelor,6,3.89,Yes,Normal,15000,Chittagong,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,8,3.3,Yes,Normal,16901,Dhaka,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.61,Yes,Critical,19682,Khulna,1,1,1.0
+Male,22,Middle class,Single,Unmarried,Bachelor,4,3.58,Yes,Abnormal,18927,Khulna,1,1,1.0
+Male,26,Middle class,Single,Unmarried,Bachelor,5,3.59,Yes,Good,4753,Chittagong,0,0,0.0
+Male,22,Middle class,Single,Unmarried,Bachelor,2,4.0,Yes,Normal,18939,Rajshahi,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.67,Yes,Good,4000,Rajshahi,0,0,0.0
+Female,21,Middle class,Single,Married,Bachelor,7,3.2,Yes,Abnormal,19787,Khulna,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,8,3.31,Yes,Abnormal,13173,Khulna,1,1,1.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,1,2.39,Yes,Critical,6200,Rangpur,1,1,1.0
+Female,21,Middle class,In a Relationship,Unmarried,Family,4,3.32,Yes,Normal,12500,Rajshahi,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,2,2.77,Yes,Critical,2554,Rajshahi,1,1,1.0
+Female,20,Middle class,Single,Unmarried,Bachelor,5,3.78,No,Critical,13480,Rangpur,1,1,1.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,8,3.0,Yes,Good,13448,Khulna,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,5,3.55,Yes,Critical,26723,Khulna,1,1,1.0
+Male,22,Middle class,Complicated,Married,Bachelor,8,3.88,Yes,Abnormal,8000,Sylhet,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,6,3.49,Yes,Critical,2000,Chittagong,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.38,Yes,Normal,4000,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,2.7,Yes,Normal,6900,Barisal,0,0,0.0
+Male,24,Middle class,Single,Unmarried,Family,4,3.89,No,Normal,17012,Sylhet,0,0,0.0
+Male,24,Rich class,Single,Unmarried,Bachelor,5,3.4,Yes,Normal,27545,Khulna,0,0,0.0
+Female,22,Middle class,Single,Unmarried,Family,4,3.7,Yes,Critical,13442,Khulna,1,1,1.0
+Male,25,Middle class,Single,Married,Bachelor,8,3.0,No,Good,17930,Rajshahi,0,0,0.0
+Female,25,Rich class,Complicated,Unmarried,Bachelor,7,2.8,Yes,Abnormal,24014,Khulna,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Bachelor,6,3.97,Yes,Good,7859,Dhaka,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,6,3.59,No,Normal,10247,Dhaka,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,3,3.3,Yes,Normal,3700,Mymensingh,0,0,0.0
+Female,22,Rich class,Single,Unmarried,Bachelor,3,3.95,Yes,Critical,26412,Khulna,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,3.21,Yes,Normal,8000,Barisal,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,9,3.13,Yes,Normal,6700,Barisal,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,2,3.73,Yes,Good,8200,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,2,3.88,Yes,Normal,5100,Dhaka,0,0,0.0
+Female,18,Middle class,In a Relationship,Unmarried,Family,3,3.5,Yes,Good,6000,Chittagong,0,0,0.0
+Male,23,Middle class,Complicated,Unmarried,Family,3,3.56,Yes,Good,19182,Dhaka,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Family,11,2.83,Yes,Abnormal,7934,Rangpur,0,0,0.0
+Female,24,Rich class,In a Relationship,Married,Family,6,3.67,No,Good,25816,Mymensingh,0,0,0.0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,6,3.51,Yes,Normal,15862,Barisal,0,0,0.0
+Female,28,Middle class,In a Relationship,Unmarried,Bachelor,12,3.56,Yes,Critical,2600,Rangpur,1,1,1.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.9,Yes,Normal,11774,Khulna,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.17,Yes,Abnormal,16030,Dhaka,1,1,1.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,8,2.9,Yes,Good,15562,Khulna,0,0,0.0
+Female,26,Middle class,Single,Married,Bachelor,9,3.78,Yes,Abnormal,19162,Sylhet,0,0,0.0
+Female,25,Lower Middle class,Single,Unmarried,Bachelor,10,4.0,No,Good,6826,Khulna,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Family,5,3.36,Yes,Critical,15010,Rajshahi,1,1,1.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,2,3.46,Yes,Normal,7400,Rangpur,0,0,0.0
+Female,24,Middle class,In a Relationship,Married,Family,6,3.2,Yes,Critical,12711,Mymensingh,1,1,1.0
+Female,20,Rich class,In a Relationship,Separated,Bachelor,4,2.69,Yes,Good,24000,Mymensingh,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Family,9,3.12,Yes,Normal,7800,Dhaka,0,0,0.0
+Female,23,Rich class,Single,Married,Bachelor,5,3.95,Yes,Abnormal,25761,Mymensingh,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,5,3.78,Yes,Normal,16259,Rajshahi,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Family,9,3.69,Yes,Critical,13200,Sylhet,1,1,1.0
+Female,26,Rich class,In a Relationship,Married,Family,6,3.45,Yes,Abnormal,11624,Dhaka,0,0,0.0
+Male,23,Middle class,In a Relationship,Unmarried,Family,5,3.0,Yes,Good,17982,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Family,5,3.78,Yes,Abnormal,8000,Chittagong,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.88,Yes,Good,2900,Dhaka,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Family,8,3.64,Yes,Normal,5500,Rajshahi,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,3,3.07,Yes,Normal,0,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,7,3.77,No,Good,10000,Rajshahi,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,10,3.55,Yes,Abnormal,13965,Dhaka,1,1,1.0
+Female,21,Middle class,Complicated,Unmarried,Family,6,2.62,No,Normal,5200,Chittagong,1,1,1.0
+Female,26,Middle class,In a Relationship,Unmarried,Bachelor,10,3.56,No,Abnormal,15863,Khulna,0,0,0.0
+Male,23,Rich class,Complicated,Unmarried,Bachelor,10,3.25,No,Normal,5100,Rajshahi,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Family,6,3.89,No,Normal,9500,Mymensingh,0,0,0.0
+Female,26,Middle class,In a Relationship,Married,Bachelor,8,3.87,Yes,Abnormal,12496,Rajshahi,0,0,0.0
+Male,22,Middle class,Single,Unmarried,Bachelor,3,4.0,Yes,Normal,13420,Rajshahi,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.83,Yes,Good,9100,Sylhet,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,4,3.68,Yes,Normal,2559,Dhaka,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Bachelor,8,3.78,Yes,Abnormal,19260,Khulna,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.6,Yes,Good,6100,Dhaka,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,5,2.54,Yes,Abnormal,4600,Sylhet,1,1,1.0
+Male,23,Middle class,In a Relationship,Married,Bachelor,7,3.26,Yes,Normal,8000,Khulna,0,0,0.0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,7,3.6,Yes,Good,10541,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.0,Yes,Normal,3500,Dhaka,0,0,0.0
+Male,20,Middle class,In a Relationship,Unmarried,Bachelor,3,3.21,Yes,Abnormal,11490,Rajshahi,0,0,0.0
+Female,24,Rich class,In a Relationship,Unmarried,Family,8,3.76,No,Normal,4000,Sylhet,0,0,0.0
+Male,26,Rich class,Single,Unmarried,Family,6,2.77,Yes,Good,5300,Sylhet,0,0,0.0
+Male,24,Middle class,Single,Unmarried,Bachelor,5,3.76,Yes,Normal,11164,Sylhet,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Family,4,3.2,Yes,Normal,5982,Dhaka,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,5,3.09,Yes,Normal,16000,Rajshahi,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.56,Yes,Good,3200,Dhaka,0,0,0.0
+Female,26,Middle class,Single,Separated,Family,8,2.97,Yes,Critical,16597,Dhaka,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.72,Yes,Normal,4000,Dhaka,0,0,0.0
+Female,20,Rich class,Single,Unmarried,Family,3,3.98,Yes,Critical,25000,Dhaka,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,5,2.99,No,Good,5600,Chittagong,0,0,0.0
+Male,25,Lower Middle class,Single,Unmarried,Bachelor,6,3.0,Yes,Critical,1283,Sylhet,1,1,1.0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,2,3.0,No,Normal,19698,Barisal,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,4,3.88,No,Abnormal,13003,Barisal,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Family,1,2.57,No,Good,20304,Rajshahi,0,0,0.0
+Female,27,Rich class,Single,Unmarried,Bachelor,12,3.69,No,Good,25000,Rajshahi,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,9,3.2,No,Abnormal,23568,Rangpur,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Family,3,2.5,No,Normal,19716,Khulna,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,9,3.56,Yes,Normal,6500,Dhaka,0,0,0.0
+Male,22,Middle class,Single,Unmarried,Bachelor,2,3.75,Yes,Normal,11804,Dhaka,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,1,3.6,Yes,Abnormal,4595,Rajshahi,1,1,1.0
+Male,17,Lower Middle class,In a Relationship,Unmarried,Bachelor,2,3.5,No,Good,6474,Chittagong,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,8,2.45,Yes,Normal,6829,Dhaka,0,0,0.0
+Female,24,Middle class,Single,Unmarried,Family,9,3.7,Yes,Abnormal,9000,Dhaka,1,1,1.0
+Female,23,Middle class,Complicated,Unmarried,Family,7,3.26,Yes,Normal,18900,Dhaka,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Family,10,3.22,Yes,Abnormal,6992,Rangpur,0,0,0.0
+Male,26,Middle class,Single,Married,Bachelor,4,3.0,Yes,Abnormal,16020,Chittagong,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,7,3.54,Yes,Normal,7100,Dhaka,0,0,0.0
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.55,No,Abnormal,9685,Barisal,1,1,1.0
+Male,20,Middle class,Single,Unmarried,Bachelor,6,3.59,No,Normal,4567,Mymensingh,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Bachelor,8,3.58,Yes,Good,12275,Barisal,0,0,0.0
+Female,20,Lower Middle class,In a Relationship,Unmarried,Bachelor,2,2.33,No,Critical,8500,Dhaka,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,10,3.78,Yes,Normal,8100,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,7,3.6,Yes,Normal,9000,Dhaka,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Family,10,3.45,No,Normal,6400,Mymensingh,1,1,1.0
+Male,25,Middle class,Single,Unmarried,Family,3,3.59,No,Good,19000,Chittagong,0,0,0.0
+Female,22,Lower Middle class,Single,Unmarried,Bachelor,2,3.56,Yes,Good,7897,Khulna,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Family,10,3.09,Yes,Normal,7862,Rangpur,0,0,0.0
+Female,21,Rich class,Single,Unmarried,Bachelor,4,3.55,Yes,Critical,28568,Dhaka,1,1,1.0
+Female,19,Lower Middle class,Complicated,Unmarried,Bachelor,2,3.09,Yes,Good,4600,Dhaka,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,9,3.5,Yes,Abnormal,4700,Mymensingh,1,1,1.0
+Female,18,Rich class,In a Relationship,Unmarried,Family,3,3.24,No,Normal,5000,Dhaka,0,0,0.0
+Female,20,Rich class,In a Relationship,Unmarried,Bachelor,3,3.7,Yes,Good,26011,Mymensingh,0,0,0.0
+Female,22,Lower Middle class,Single,Unmarried,Family,6,3.5,Yes,Good,1281,Sylhet,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,5,3.7,No,Abnormal,5000,Rangpur,1,1,1.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,7,3.97,Yes,Good,7859,Khulna,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Family,11,2.92,Yes,Normal,9000,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.42,No,Critical,15471,Mymensingh,1,1,1.0
+Female,26,Rich class,In a Relationship,Married,Family,9,3.8,Yes,Good,10136,Dhaka,0,0,0.0
+Female,19,Rich class,In a Relationship,Unmarried,Bachelor,5,3.67,No,Normal,27779,Rajshahi,0,0,0.0
+Male,26,Middle class,Single,Unmarried,Family,7,3.88,Yes,Normal,16136,Mymensingh,0,0,0.0
+Male,25,Lower Middle class,Single,Unmarried,Bachelor,8,3.49,No,Abnormal,5600,Dhaka,1,1,1.0
+Female,26,Rich class,In a Relationship,Married,Family,8,3.1,Yes,Good,12809,Dhaka,0,0,0.0
+Male,20,Rich class,Single,Unmarried,Bachelor,5,3.59,Yes,Good,23822,Khulna,0,0,0.0
+Female,24,Middle class,Single,Unmarried,Bachelor,6,3.08,No,Critical,12853,Sylhet,1,1,1.0
+Male,23,Lower Middle class,In a Relationship,Married,Family,6,3.2,No,Abnormal,7063,Khulna,0,0,0.0
+Male,28,Middle class,Complicated,Married,Family,9,3.1,No,Good,17463,Rangpur,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,5,3.59,No,Normal,12006,Dhaka,0,0,0.0
+Male,22,Middle class,Single,Unmarried,Bachelor,4,3.59,No,Abnormal,19411,Khulna,1,1,1.0
+Male,21,Middle class,Single,Unmarried,Bachelor,6,3.59,Yes,Good,17012,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.47,No,Normal,8700,Dhaka,0,0,0.0
+Female,24,Rich class,In a Relationship,Unmarried,Family,8,3.2,Yes,Normal,6000,Chittagong,0,0,0.0
+Male,23,Middle class,Single,Married,Family,3,3.55,No,Critical,18436,Chittagong,1,1,1.0
+Female,24,Lower Middle class,Single,Unmarried,Family,3,2.66,Yes,Normal,6000,Rajshahi,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,2,3.13,Yes,Normal,3000,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,1,3.58,Yes,Normal,4500,Rangpur,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,7,3.04,Yes,Good,9000,Sylhet,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,9,3.1,Yes,Good,1500,Dhaka,0,0,0.0
+Female,21,Middle class,Single,Unmarried,Bachelor,9,3.67,Yes,Normal,11232,Chittagong,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.63,Yes,Normal,5800,Dhaka,0,0,0.0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,3,2.9,Yes,Good,15008,Chittagong,0,0,0.0
+Female,21,Rich class,Single,Unmarried,Bachelor,4,3.55,No,Normal,20477,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,8,3.43,No,Abnormal,19036,Sylhet,0,0,0.0
+Female,22,Lower Middle class,Single,Unmarried,Bachelor,5,3.8,Yes,Normal,7609,Barisal,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.57,No,Normal,8200,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,9,3.85,Yes,Good,7800,Rangpur,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.31,Yes,Good,9000,Dhaka,0,0,0.0
+Female,23,Lower Middle class,In a Relationship,Unmarried,Family,4,3.7,No,Critical,1356,Sylhet,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,2,3.1,Yes,Abnormal,4200,Dhaka,1,1,1.0
+Female,24,Lower Middle class,Single,Unmarried,Family,2,3.74,Yes,Good,4000,Mymensingh,0,0,0.0
+Female,24,Rich class,Complicated,Unmarried,Bachelor,5,3.8,Yes,Abnormal,26116,Barisal,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,6,3.58,Yes,Good,4200,Rangpur,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,3.1,Yes,Good,7000,Barisal,0,0,0.0
+Male,21,Middle class,In a Relationship,Unmarried,Bachelor,4,3.88,Yes,Normal,12000,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,5,3.0,Yes,Abnormal,13181,Barisal,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,3,2.53,Yes,Normal,5800,Rajshahi,0,0,0.0
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,7,3.75,Yes,Abnormal,8955,Khulna,1,1,1.0
+Female,20,Middle class,Single,Unmarried,Family,4,3.23,No,Abnormal,18135,Barisal,1,1,1.0
+Female,25,Rich class,Single,Unmarried,Bachelor,5,3.8,Yes,Good,24023,Rangpur,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,3.8,No,Normal,6700,Dhaka,0,0,0.0
+Female,24,Rich class,Single,Unmarried,Bachelor,7,2.9,Yes,Good,6700,Barisal,0,0,0.0
+Male,26,Middle class,In a Relationship,Unmarried,Bachelor,8,3.0,Yes,Good,15397,Khulna,0,0,0.0
+Female,20,Middle class,Single,Unmarried,Bachelor,3,2.67,No,Critical,17362,Chittagong,1,1,1.0
+Male,24,Middle class,Single,Unmarried,Bachelor,4,3.4,No,Abnormal,17932,Sylhet,1,1,1.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,5,3.16,No,Normal,8000,Dhaka,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,5,3.82,Yes,Good,8058,Rangpur,0,0,0.0
+Male,26,Rich class,Single,Married,Bachelor,2,3.0,No,Critical,28707,Dhaka,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,8,3.36,Yes,Normal,8800,Dhaka,0,0,0.0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,2,3.2,No,Good,16258,Dhaka,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,2.68,Yes,Normal,9834,Rajshahi,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,7,3.03,Yes,Critical,5800,Dhaka,1,1,1.0
+Female,21,Lower Middle class,In a Relationship,Unmarried,Family,5,3.9,Yes,Normal,4890,Chittagong,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,5,3.4,No,Critical,16660,Rajshahi,1,1,1.0
+Female,18,Lower Middle class,Single,Unmarried,Bachelor,2,3.78,No,Normal,5702,Barisal,0,0,0.0
+Female,23,Rich class,Single,Unmarried,Bachelor,6,3.66,Yes,Normal,28000,Mymensingh,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.14,Yes,Abnormal,3047,Rajshahi,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Bachelor,7,2.73,Yes,Normal,13600,Sylhet,0,0,0.0
+Female,28,Rich class,In a Relationship,Married,Family,9,3.04,No,Normal,23150,Khulna,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.86,Yes,Abnormal,12260,Khulna,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,3.83,No,Abnormal,5408,Chittagong,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.68,Yes,Abnormal,3800,Dhaka,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,2,3.06,No,Normal,7500,Dhaka,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.14,Yes,Normal,10383,Khulna,0,0,0.0
+Male,18,Middle class,Complicated,Unmarried,Family,6,2.67,Yes,Good,6100,Mymensingh,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,3,3.59,Yes,Normal,7900,Sylhet,0,0,0.0
+Female,21,Lower Middle class,In a Relationship,Unmarried,Bachelor,3,3.78,No,Normal,8425,Chittagong,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,6,3.41,No,Abnormal,13884,Barisal,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.35,Yes,Normal,6700,Sylhet,0,0,0.0
+Female,19,Middle class,Single,Unmarried,Bachelor,3,3.2,Yes,Normal,18436,Dhaka,0,0,0.0
+Male,20,Lower Middle class,In a Relationship,Unmarried,Family,2,3.58,No,Abnormal,7928,Rangpur,0,0,0.0
+Female,26,Rich class,In a Relationship,Married,Family,6,3.12,Yes,Normal,12748,Barisal,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,2,3.44,Yes,Critical,10361,Khulna,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,6,2.85,Yes,Normal,4200,Dhaka,0,0,0.0
+Male,18,Rich class,In a Relationship,Unmarried,Bachelor,5,3.5,No,Normal,26589,Sylhet,0,0,0.0
+Male,26,Middle class,Single,Unmarried,Family,8,3.82,Yes,Critical,17412,Dhaka,1,1,1.0
+Male,26,Rich class,Single,Unmarried,Family,9,2.63,Yes,Critical,8000,Chittagong,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,7,2.63,No,Normal,7700,Dhaka,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,9,3.43,Yes,Abnormal,9896,Dhaka,1,1,1.0
+Male,21,Rich class,Single,Married,Family,5,3.45,Yes,Normal,22386,Khulna,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,7,3.23,Yes,Critical,2100,Rajshahi,1,1,1.0
+Female,26,Rich class,In a Relationship,Married,Family,11,3.25,Yes,Normal,10133,Dhaka,0,0,0.0
+Male,20,Lower Middle class,In a Relationship,Married,Family,4,3.6,No,Normal,8500,Chittagong,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,6,3.75,Yes,Normal,6600,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,9,3.12,Yes,Good,2500,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Family,3,2.6,No,Abnormal,10308,Khulna,1,1,1.0
+Female,22,Rich class,Single,Unmarried,Family,5,3.11,Yes,Critical,3000,Rajshahi,1,1,1.0
+Male,21,Middle class,Single,Unmarried,Bachelor,3,3.29,Yes,Critical,19684,Chittagong,1,1,1.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,6,3.75,Yes,Normal,5000,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,3.58,Yes,Abnormal,8000,Dhaka,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,3,3.38,Yes,Normal,15500,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,3.48,No,Normal,4600,Dhaka,1,1,1.0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,9,3.67,No,Normal,11164,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,6,3.48,Yes,Good,6500,Dhaka,0,0,0.0
+Female,24,Rich class,Complicated,Unmarried,Family,5,3.1,Yes,Good,28142,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,3.6,Yes,Good,6800,Rangpur,0,0,0.0
+Female,19,Middle class,Single,Unmarried,Family,1,2.78,Yes,Critical,16642,Barisal,1,1,1.0
+Male,20,Middle class,Single,Unmarried,Bachelor,4,3.6,Yes,Normal,4000,Rangpur,0,0,0.0
+Male,18,Middle class,Single,Unmarried,Family,3,2.5,Yes,Critical,13403,Barisal,1,1,1.0
+Male,24,Middle class,Single,Married,Bachelor,6,3.66,Yes,Good,14385,Barisal,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.87,Yes,Critical,6100,Dhaka,1,1,1.0
+Female,23,Lower Middle class,Complicated,Separated,Bachelor,7,3.88,No,Normal,6500,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,11,3.88,Yes,Normal,4600,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,2,2.85,Yes,Abnormal,4200,Dhaka,1,1,1.0
+Female,27,Middle class,In a Relationship,Unmarried,Bachelor,6,3.56,Yes,Normal,15007,Dhaka,0,0,0.0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,0,3.6,Yes,Good,4000,Chittagong,0,0,0.0
+Male,27,Middle class,Single,Separated,Bachelor,10,3.38,No,Critical,11957,Mymensingh,1,1,1.0
+Male,25,Middle class,Single,Unmarried,Bachelor,6,3.62,No,Critical,6500,Rajshahi,1,1,1.0
+Female,22,Middle class,In a Relationship,Unmarried,Family,2,3.45,No,Abnormal,18224,Rajshahi,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,3.53,Yes,Good,7600,Sylhet,0,0,0.0
+Female,24,Middle class,In a Relationship,Married,Family,5,3.63,No,Abnormal,13083,Dhaka,0,0,0.0
+Female,25,Rich class,In a Relationship,Married,Family,6,2.9,Yes,Critical,21378,Dhaka,1,1,1.0
+Female,22,Middle class,In a Relationship,Unmarried,Family,8,3.45,Yes,Normal,16600,Rajshahi,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,3,2.63,Yes,Good,7248,Sylhet,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,8,3.67,Yes,Good,8200,Mymensingh,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,2,2.72,Yes,Normal,8000,Sylhet,0,0,0.0
+Female,24,Rich class,In a Relationship,Unmarried,Family,6,3.1,No,Normal,28000,Chittagong,0,0,0.0
+Male,26,Rich class,Single,Unmarried,Family,2,2.58,Yes,Abnormal,4000,Mymensingh,1,1,1.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,8,3.45,Yes,Normal,17982,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.83,Yes,Normal,8959,Rangpur,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,9,3.55,Yes,Normal,6730,Sylhet,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,2.85,Yes,Abnormal,9300,Dhaka,1,1,1.0
+Female,20,Middle class,Single,Unmarried,Bachelor,4,3.93,Yes,Normal,16311,Barisal,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Bachelor,7,3.0,Yes,Abnormal,19852,Dhaka,1,1,1.0
+Female,22,Middle class,In a Relationship,Unmarried,Family,8,3.0,Yes,Abnormal,11606,Khulna,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,6,3.47,No,Normal,17982,Dhaka,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Family,6,3.24,Yes,Normal,9000,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.7,Yes,Normal,12800,Dhaka,0,0,0.0
+Female,20,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,3.6,Yes,Normal,3000,Rangpur,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,2,3.51,Yes,Good,7500,Dhaka,0,0,0.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,7,3.45,Yes,Good,5500,Khulna,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,11,3.39,Yes,Normal,3460,Dhaka,0,0,0.0
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.12,No,Critical,3000,Barisal,1,1,1.0
+Female,22,Middle class,In a Relationship,Separated,Bachelor,5,3.67,Yes,Critical,18887,Khulna,1,1,1.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,4,3.37,Yes,Abnormal,6889,Dhaka,1,1,1.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,4,3.18,Yes,Normal,6305,Sylhet,0,0,0.0
+Male,23,Lower Middle class,Complicated,Separated,Bachelor,1,3.46,No,Normal,1577,Chittagong,1,0,0.0
+Male,24,Middle class,Single,Unmarried,Bachelor,0,3.08,No,Critical,9500,Rajshahi,1,1,1.0
+Male,26,Middle class,In a Relationship,Unmarried,Family,8,3.21,Yes,Good,12299,Dhaka,0,0,0.0
+Male,25,Middle class,In a Relationship,Unmarried,Bachelor,3,3.0,No,Abnormal,13012,Khulna,0,0,0.0
+Male,24,Middle class,Single,Unmarried,Family,4,3.65,Yes,Good,15000,Chittagong,0,0,0.0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,3,2.9,Yes,Abnormal,11307,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,9,3.87,Yes,Good,18269,Dhaka,0,0,0.0
+Male,21,Middle class,In a Relationship,Married,Bachelor,5,3.12,No,Normal,12944,Chittagong,0,0,0.0
+Male,21,Middle class,Complicated,Unmarried,Family,4,3.5,Yes,Abnormal,13755,Khulna,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,3,3.87,Yes,Normal,7600,Dhaka,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Family,3,4.0,Yes,Good,4400,Dhaka,0,0,0.0
+Female,19,Middle class,In a Relationship,Unmarried,Bachelor,4,3.3,Yes,Good,19780,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,3,2.57,No,Normal,9200,Dhaka,0,0,0.0
+Female,22,Lower Middle class,Single,Unmarried,Bachelor,4,3.0,Yes,Normal,8500,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,2.63,Yes,Normal,5300,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,3.27,Yes,Normal,7400,Sylhet,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,6,3.83,Yes,Good,5500,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,2.5,Yes,Critical,4900,Rangpur,1,1,1.0
+Male,25,Middle class,In a Relationship,Unmarried,Bachelor,9,3.56,Yes,Abnormal,12287,Khulna,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.38,Yes,Normal,2300,Dhaka,0,0,0.0
+Male,26,Middle class,Single,Married,Bachelor,8,3.0,Yes,Abnormal,15820,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,3,2.83,Yes,Normal,5900,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Married,Family,9,3.76,Yes,Normal,12136,Chittagong,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,0,3.82,Yes,Good,7000,Dhaka,0,0,0.0
+Female,24,Middle class,Single,Unmarried,Family,4,2.56,Yes,Normal,6192,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,3,3.7,Yes,Good,2542,Rajshahi,0,0,0.0
+Female,22,Middle class,In a Relationship,Married,Bachelor,4,3.0,Yes,Abnormal,19592,Dhaka,0,0,0.0
+Female,22,Rich class,Single,Unmarried,Family,9,2.65,No,Abnormal,28585,Sylhet,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.23,Yes,Normal,5400,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,11,2.59,Yes,Abnormal,7400,Rangpur,1,1,1.0
+Male,21,Middle class,Single,Married,Family,6,3.72,Yes,Normal,15439,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,2,3.08,Yes,Normal,5800,Barisal,0,0,0.0
+Male,25,Rich class,In a Relationship,Unmarried,Family,8,2.5,Yes,Abnormal,28100,Dhaka,0,0,0.0
+Female,21,Middle class,In a Relationship,Unmarried,Family,4,3.7,Yes,Good,8000,Rangpur,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,5,3.17,Yes,Normal,7900,Sylhet,0,0,0.0
+Male,23,Middle class,Single,Married,Bachelor,6,3.55,Yes,Normal,11000,Barisal,0,0,0.0
+Male,24,Rich class,Single,Unmarried,Family,5,3.1,Yes,Good,29433,Dhaka,0,0,0.0
+Female,20,Middle class,In a Relationship,Unmarried,Family,3,3.5,No,Abnormal,18295,Chittagong,0,0,0.0
+Female,22,Middle class,Single,Married,Family,7,3.85,No,Critical,12865,Sylhet,1,1,1.0
+Female,23,Middle class,In a Relationship,Married,Family,5,3.75,No,Normal,11432,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.59,Yes,Normal,3350,Dhaka,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,10,2.63,Yes,Good,5500,Khulna,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Family,8,3.54,Yes,Normal,6600,Rajshahi,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Family,7,3.49,Yes,Good,13140,Dhaka,0,0,0.0
+Male,21,Middle class,In a Relationship,Unmarried,Family,4,2.6,Yes,Normal,14687,Khulna,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,6,3.78,No,Abnormal,19868,Dhaka,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.54,Yes,Normal,3100,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,3.7,No,Normal,4900,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,3.03,Yes,Normal,8800,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,4,3.16,Yes,Normal,4300,Dhaka,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Bachelor,4,3.78,No,Normal,9866,Dhaka,0,0,0.0
+Female,22,Middle class,In a Relationship,Married,Bachelor,7,3.55,Yes,Normal,9500,Rajshahi,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,6,2.67,Yes,Good,8400,Rangpur,0,0,0.0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,6,3.67,No,Critical,11813,Chittagong,1,1,1.0
+Male,26,Middle class,In a Relationship,Unmarried,Bachelor,6,3.71,Yes,Good,18803,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Bachelor,4,3.58,No,Normal,8500,Rajshahi,0,0,0.0
+Female,24,Middle class,Single,Unmarried,Family,2,3.48,Yes,Good,7500,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,5,3.09,Yes,Normal,1000,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Unmarried,Bachelor,7,3.5,No,Abnormal,11805,Barisal,0,0,0.0
+Female,17,Lower Middle class,In a Relationship,Unmarried,Family,1,3.26,Yes,Critical,5000,Rajshahi,1,1,1.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,0,2.41,Yes,Critical,7900,Rangpur,1,1,1.0
+Female,20,Middle class,Single,Unmarried,Bachelor,2,3.78,No,Good,13480,Rangpur,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Family,3,3.71,Yes,Abnormal,6000,Dhaka,1,1,1.0
+Female,24,Lower Middle class,Single,Unmarried,Family,7,3.36,No,Good,4500,Khulna,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.7,Yes,Normal,11400,Dhaka,0,0,0.0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,4,3.75,Yes,Good,13302,Barisal,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Family,8,3.29,Yes,Normal,5800,Mymensingh,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Family,2,3.58,Yes,Normal,3630,Chittagong,0,0,0.0
+Female,23,Lower Middle class,In a Relationship,Unmarried,Bachelor,7,2.7,No,Normal,6669,Rajshahi,0,0,0.0
+Female,21,Middle class,Single,Unmarried,Bachelor,3,3.15,No,Good,18115,Dhaka,0,0,0.0
+Female,23,Middle class,Complicated,Separated,Family,4,3.67,Yes,Good,11346,Rajshahi,0,0,0.0
+Female,21,Rich class,In a Relationship,Unmarried,Bachelor,5,4.0,Yes,Normal,26589,Sylhet,0,0,0.0
+Male,21,Rich class,Single,Unmarried,Bachelor,2,3.5,Yes,Good,22775,Dhaka,0,0,0.0
+Female,22,Rich class,In a Relationship,Married,Bachelor,5,3.5,Yes,Normal,25000,Rangpur,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.25,Yes,Critical,9600,Dhaka,1,1,1.0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,9,3.48,Yes,Critical,6598,Dhaka,1,1,1.0
+Female,26,Lower Middle class,In a Relationship,Unmarried,Family,7,3.92,Yes,Good,3995,Rangpur,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,7,3.51,Yes,Normal,7500,Sylhet,0,0,0.0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,8,3.0,Yes,Abnormal,17880,Khulna,0,0,0.0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,7,3.67,No,Normal,15000,Chittagong,0,0,0.0
+Female,28,Middle class,In a Relationship,Married,Family,6,3.5,Yes,Abnormal,16705,Barisal,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,4,2.36,Yes,Good,6491,Dhaka,0,0,0.0
+Male,21,Middle class,In a Relationship,Unmarried,Bachelor,4,3.78,Yes,Normal,10000,Dhaka,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,3,2.5,Yes,Normal,7493,Khulna,0,0,0.0
+Female,26,Middle class,Single,Unmarried,Bachelor,7,3.65,Yes,Normal,11000,Chittagong,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,9,3.68,Yes,Abnormal,8500,Khulna,1,1,1.0
+Male,20,Middle class,Single,Married,Bachelor,5,3.4,Yes,Critical,16169,Chittagong,1,1,1.0
+Male,28,Lower Middle class,Single,Unmarried,Family,12,3.21,No,Normal,10000,Khulna,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,3,3.37,Yes,Normal,7700,Dhaka,0,0,0.0
+Female,21,Lower Middle class,Single,Separated,Family,3,3.26,No,Critical,1953,Mymensingh,1,1,1.0
+Female,26,Lower Middle class,Single,Unmarried,Bachelor,6,3.75,No,Critical,6187,Chittagong,1,1,1.0
+Female,24,Middle class,Complicated,Married,Family,8,3.46,No,Abnormal,11606,Rangpur,0,0,0.0
+Female,22,Middle class,Single,Unmarried,Bachelor,5,3.5,Yes,Normal,13457,Dhaka,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,4,3.13,Yes,Good,8965,Mymensingh,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,7,3.48,Yes,Normal,8100,Dhaka,0,0,0.0
+Male,25,Lower Middle class,Single,Unmarried,Family,7,3.95,Yes,Good,4500,Mymensingh,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Family,4,3.5,Yes,Critical,18000,Dhaka,1,1,1.0
+Male,20,Lower Middle class,Single,Unmarried,Family,5,3.28,No,Critical,6000,Chittagong,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,8,3.6,Yes,Critical,7500,Barisal,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.92,Yes,Good,7000,Dhaka,0,0,0.0
+Male,19,Middle class,Complicated,Unmarried,Family,1,3.33,Yes,Abnormal,11200,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,9,3.9,Yes,Good,4600,Dhaka,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,9,3.6,Yes,Normal,9789,Khulna,0,0,0.0
+Female,18,Lower Middle class,In a Relationship,Married,Family,5,3.6,No,Abnormal,6500,Rajshahi,0,0,0.0
+Female,24,Rich class,Single,Married,Bachelor,5,4.0,Yes,Normal,22592,Rajshahi,0,0,0.0
+Female,26,Lower Middle class,In a Relationship,Unmarried,Family,8,3.75,Yes,Normal,1758,Rajshahi,0,0,0.0
+Male,22,Middle class,In a Relationship,Separated,Family,7,3.54,Yes,Abnormal,9500,Rajshahi,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,2,3.04,Yes,Normal,6734,Sylhet,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.45,Yes,Abnormal,7600,Dhaka,1,1,1.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,4.0,Yes,Abnormal,10064,Khulna,1,1,1.0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,2,2.6,Yes,Abnormal,4513,Rajshahi,1,1,1.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,8,3.75,Yes,Abnormal,2830,Khulna,1,1,1.0
+Male,21,Middle class,Single,Separated,Family,4,3.0,Yes,Normal,10000,Rangpur,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,2,3.73,Yes,Normal,7486,Sylhet,0,0,0.0
+Male,18,Rich class,Single,Married,Bachelor,4,3.67,No,Good,21773,Khulna,0,0,0.0
+Male,22,Middle class,Single,Unmarried,Bachelor,8,3.5,Yes,Normal,14412,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.32,Yes,Abnormal,8900,Dhaka,1,1,1.0
+Female,18,Middle class,Complicated,Unmarried,Family,8,2.95,No,Good,6100,Barisal,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,4,3.78,Yes,Critical,14510,Khulna,1,1,1.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,4,3.3,No,Critical,909,Sylhet,1,1,1.0
+Male,21,Middle class,Complicated,Unmarried,Family,3,3.7,Yes,Good,17556,Khulna,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,5,3.45,Yes,Good,11500,Rajshahi,0,0,0.0
+Female,26,Rich class,In a Relationship,Married,Family,6,3.65,Yes,Normal,12113,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,3.62,Yes,Normal,12000,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,7,3.75,Yes,Good,13127,Rangpur,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Bachelor,6,4.0,Yes,Normal,20658,Chittagong,0,0,0.0
+Female,24,Rich class,Single,Unmarried,Bachelor,5,3.45,Yes,Abnormal,23609,Dhaka,0,0,0.0
+Male,22,Middle class,In a Relationship,Separated,Bachelor,3,3.58,No,Normal,17071,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.27,Yes,Good,9400,Dhaka,0,0,0.0
+Female,24,Middle class,Single,Unmarried,Family,10,3.54,Yes,Critical,6808,Dhaka,1,1,1.0
+Male,20,Lower Middle class,Single,Unmarried,Family,3,3.3,Yes,Abnormal,1364,Mymensingh,1,1,1.0
+Female,22,Middle class,In a Relationship,Unmarried,Family,5,3.89,Yes,Abnormal,14814,Khulna,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,9,3.14,Yes,Normal,3500,Dhaka,0,0,0.0
+Female,21,Rich class,Complicated,Separated,Bachelor,8,3.22,No,Good,23698,Rangpur,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,6,4.0,Yes,Good,15746,Sylhet,0,0,0.0
+Female,20,Lower Middle class,Single,Unmarried,Family,5,3.75,Yes,Critical,6453,Chittagong,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,3.63,Yes,Normal,3550,Dhaka,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Family,6,3.93,No,Normal,3400,Dhaka,0,0,0.0
+Male,28,Middle class,Single,Unmarried,Family,7,2.87,Yes,Abnormal,14540,Sylhet,1,1,1.0
+Female,27,Rich class,In a Relationship,Unmarried,Family,8,3.2,No,Normal,26602,Rangpur,0,0,0.0
+Female,20,Lower Middle class,In a Relationship,Unmarried,Family,5,3.5,No,Normal,3900,Chittagong,0,0,0.0
+Female,20,Middle class,Single,Unmarried,Bachelor,4,3.17,No,Normal,15000,Rajshahi,1,0,0.0
+Male,20,Middle class,Single,Married,Bachelor,1,3.0,No,Abnormal,11982,Barisal,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,8,3.88,Yes,Good,6600,Rangpur,0,0,0.0
+Female,22,Middle class,Single,Separated,Bachelor,7,4.0,Yes,Normal,6700,Rangpur,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,3.2,No,Normal,7700,Dhaka,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,5,2.66,Yes,Abnormal,6842,Dhaka,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,5,3.8,Yes,Abnormal,6939,Mymensingh,1,1,1.0
+Female,24,Rich class,In a Relationship,Married,Family,4,3.47,Yes,Abnormal,23300,Khulna,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,6,3.45,Yes,Critical,17012,Sylhet,1,1,1.0
+Male,20,Middle class,In a Relationship,Unmarried,Family,3,3.5,No,Normal,14687,Chittagong,0,0,0.0
+Male,27,Middle class,In a Relationship,Unmarried,Bachelor,2,3.0,Yes,Abnormal,17880,Khulna,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,2.89,Yes,Normal,13200,Sylhet,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,6,3.66,No,Abnormal,19761,Barisal,0,0,0.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,7,3.98,Yes,Abnormal,8182,Rajshahi,1,1,1.0
+Male,28,Middle class,Single,Married,Bachelor,8,3.0,Yes,Good,16053,Chittagong,0,0,0.0
+Female,22,Rich class,Single,Unmarried,Family,5,3.45,Yes,Abnormal,20000,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Bachelor,7,2.89,No,Normal,16211,Barisal,1,1,1.0
+Female,25,Lower Middle class,Single,Unmarried,Family,9,3.44,Yes,Normal,9000,Mymensingh,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,0,2.37,Yes,Critical,9000,Rangpur,1,1,1.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,4,3.55,Yes,Normal,4950,Mymensingh,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.44,Yes,Normal,2600,Dhaka,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,4,2.89,Yes,Good,7477,Khulna,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Family,4,3.47,No,Good,3410,Khulna,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,3,3.22,Yes,Good,9300,Barisal,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,6,3.65,Yes,Normal,17208,Barisal,0,0,0.0
+Male,28,Middle class,In a Relationship,Married,Family,12,3.67,Yes,Normal,20000,Chittagong,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,8,3.72,Yes,Normal,6927,Sylhet,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,6,4.0,Yes,Normal,8300,Mymensingh,0,0,0.0
+Female,22,Middle class,Single,Unmarried,Bachelor,4,3.26,No,Normal,12105,Sylhet,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,2.55,Yes,Normal,5200,Dhaka,0,0,0.0
+Male,26,Rich class,Single,Unmarried,Bachelor,6,3.3,No,Critical,20081,Dhaka,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Family,3,2.4,No,Abnormal,19929,Khulna,1,1,1.0
+Female,24,Middle class,Single,Married,Bachelor,5,3.56,Yes,Critical,11232,Khulna,1,1,1.0
+Male,22,Middle class,Single,Unmarried,Bachelor,3,3.42,Yes,Abnormal,16588,Mymensingh,1,1,1.0
+Male,27,Middle class,Single,Unmarried,Family,5,3.59,No,Good,4785,Khulna,0,0,0.0
+Female,21,Lower Middle class,In a Relationship,Unmarried,Family,5,3.5,No,Normal,5600,Rajshahi,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,3.23,No,Normal,6300,Dhaka,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Bachelor,4,3.26,No,Good,11346,Dhaka,0,0,0.0
+Female,17,Lower Middle class,Complicated,Unmarried,Bachelor,1,3.33,Yes,Good,9621,Rangpur,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Family,9,3.86,No,Abnormal,8100,Rajshahi,1,1,1.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,4,3.74,Yes,Abnormal,5505,Mymensingh,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,3.41,Yes,Good,7000,Sylhet,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.5,Yes,Critical,5387,Sylhet,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,3.23,Yes,Normal,9800,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,2,3.35,Yes,Normal,4630,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,9,3.4,No,Normal,9300,Chittagong,0,0,0.0
+Male,23,Rich class,Single,Unmarried,Family,8,3.46,Yes,Normal,20000,Mymensingh,0,0,0.0
+Female,25,Rich class,In a Relationship,Unmarried,Family,11,3.26,Yes,Good,28000,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,3.45,Yes,Critical,4200,Dhaka,1,1,1.0
+Female,22,Middle class,Single,Unmarried,Bachelor,7,3.0,Yes,Critical,19144,Khulna,1,1,1.0
+Male,25,Rich class,Single,Unmarried,Family,6,3.5,No,Normal,21000,Khulna,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,5,3.0,Yes,Critical,8500,Dhaka,1,1,1.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,7,3.31,Yes,Critical,4400,Rangpur,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,11,3.41,Yes,Normal,4630,Dhaka,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,2,3.59,Yes,Good,5150,Mymensingh,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,4,2.83,Yes,Good,6500,Sylhet,0,0,0.0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,5,3.89,No,Good,19425,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,2,3.09,Yes,Good,5100,Rangpur,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,6,3.6,No,Good,7800,Dhaka,0,0,0.0
+Female,17,Lower Middle class,In a Relationship,Unmarried,Family,2,3.41,No,Critical,10000,Mymensingh,1,1,1.0
+Male,20,Middle class,Single,Unmarried,Family,3,3.74,Yes,Good,2522,Rangpur,0,0,0.0
+Female,22,Middle class,Single,Unmarried,Bachelor,2,3.78,Yes,Critical,14230,Sylhet,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Bachelor,4,3.03,Yes,Normal,4200,Sylhet,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Family,3,2.8,Yes,Normal,9003,Dhaka,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Family,3,3.56,Yes,Abnormal,8271,Dhaka,1,1,1.0
+Male,26,Middle class,In a Relationship,Unmarried,Family,3,3.0,Yes,Good,17982,Mymensingh,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.93,Yes,Normal,4100,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,2.68,Yes,Normal,8100,Dhaka,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,4,3.84,Yes,Good,9856,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,2.95,No,Abnormal,8800,Dhaka,1,1,1.0
+Female,22,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,3.28,Yes,Normal,14000,Rangpur,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.2,Yes,Good,3400,Dhaka,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Family,4,3.42,Yes,Abnormal,14974,Barisal,1,1,1.0
+Male,20,Rich class,Single,Unmarried,Bachelor,8,3.46,No,Critical,25000,Dhaka,1,1,1.0
+Female,20,Lower Middle class,Complicated,Unmarried,Family,3,2.8,No,Good,1434,Dhaka,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Family,2,3.94,Yes,Abnormal,16484,Rajshahi,1,1,1.0
+Female,22,Lower Middle class,In a Relationship,Married,Bachelor,5,3.75,No,Good,9621,Dhaka,0,0,0.0
+Female,20,Middle class,In a Relationship,Unmarried,Family,4,3.3,No,Normal,12472,Khulna,0,0,0.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,7,3.12,Yes,Normal,5896,Sylhet,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Family,3,3.18,Yes,Critical,8100,Dhaka,1,1,1.0
+Female,24,Rich class,Single,Unmarried,Bachelor,9,3.5,Yes,Normal,22387,Rajshahi,0,0,0.0
+Male,27,Middle class,Single,Married,Family,11,3.56,Yes,Good,16593,Khulna,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,4,3.37,Yes,Good,6800,Sylhet,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,3,3.34,No,Normal,7000,Barisal,0,0,0.0
+Female,21,Middle class,In a Relationship,Unmarried,Family,5,3.2,No,Normal,2300,Mymensingh,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.01,Yes,Abnormal,4700,Sylhet,1,1,1.0
+Male,21,Middle class,Single,Unmarried,Bachelor,3,3.6,No,Normal,10801,Rajshahi,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,0,2.39,Yes,Critical,6200,Rangpur,1,1,1.0
+Female,24,Lower Middle class,In a Relationship,Unmarried,Bachelor,8,3.34,No,Good,2728,Mymensingh,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,2,3.34,Yes,Good,6600,Dhaka,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,5,3.2,No,Abnormal,5400,Chittagong,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.55,Yes,Normal,6600,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,11,3.86,Yes,Normal,6600,Rangpur,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.3,Yes,Good,11800,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,4,3.0,Yes,Normal,1682,Rangpur,0,0,0.0
+Female,23,Middle class,In a Relationship,Married,Bachelor,8,2.89,Yes,Good,13050,Sylhet,0,0,0.0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,5,3.89,Yes,Normal,12000,Dhaka,0,0,0.0
+Male,22,Middle class,Single,Unmarried,Bachelor,5,3.2,Yes,Normal,18218,Chittagong,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.05,Yes,Abnormal,5500,Barisal,1,1,1.0
+Female,24,Middle class,Single,Unmarried,Bachelor,8,3.65,No,Normal,10000,Barisal,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,11,3.18,Yes,Normal,1300,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,6,3.43,No,Abnormal,19036,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,3,3.44,Yes,Normal,6900,Barisal,0,0,0.0
+Male,21,Middle class,In a Relationship,Unmarried,Bachelor,8,3.56,Yes,Normal,12006,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,3.46,Yes,Abnormal,7500,Dhaka,1,1,1.0
+Female,21,Lower Middle class,In a Relationship,Unmarried,Bachelor,3,3.54,Yes,Good,833,Mymensingh,0,0,0.0
+Female,26,Lower Middle class,Single,Unmarried,Bachelor,7,3.9,Yes,Normal,3000,Dhaka,0,0,0.0
+Male,26,Lower Middle class,Single,Unmarried,Bachelor,8,3.98,No,Normal,5000,Barisal,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,3.59,No,Abnormal,8800,Barisal,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,3,3.01,Yes,Abnormal,8000,Dhaka,1,1,1.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,5,3.46,No,Normal,9000,Chittagong,0,0,0.0
+Female,20,Middle class,Single,Unmarried,Bachelor,5,3.49,Yes,Abnormal,11317,Chittagong,1,1,1.0
+Female,21,Middle class,Single,Unmarried,Bachelor,6,3.9,No,Abnormal,13071,Rangpur,1,1,1.0
+Male,22,Lower Middle class,In a Relationship,Unmarried,Bachelor,7,3.0,Yes,Normal,8600,Barisal,0,0,0.0
+Male,22,Rich class,Single,Unmarried,Bachelor,10,3.47,Yes,Normal,21009,Dhaka,0,0,0.0
+Female,19,Lower Middle class,In a Relationship,Unmarried,Family,3,3.7,No,Normal,7303,Khulna,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.6,Yes,Good,3400,Dhaka,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,6,3.69,Yes,Normal,7010,Sylhet,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,9,3.23,Yes,Normal,19787,Rajshahi,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Family,4,3.0,Yes,Good,8479,Dhaka,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Bachelor,4,3.4,No,Critical,5000,Barisal,1,1,1.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,5,2.71,Yes,Normal,6100,Rangpur,0,0,0.0
+Male,28,Middle class,In a Relationship,Married,Bachelor,5,3.0,Yes,Normal,15794,Chittagong,0,0,0.0
+Female,22,Rich class,Single,Unmarried,Family,5,2.92,Yes,Abnormal,27988,Khulna,1,1,1.0
+Male,22,Lower Middle class,Single,Married,Bachelor,2,2.75,Yes,Abnormal,5429,Rajshahi,0,1,1.0
+Male,23,Middle class,Single,Unmarried,Family,3,4.0,No,Normal,17075,Chittagong,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.11,Yes,Normal,13200,Dhaka,0,0,0.0
+Female,24,Middle class,In a Relationship,Married,Family,4,3.58,Yes,Normal,11280,Chittagong,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Bachelor,3,3.89,Yes,Good,23633,Barisal,0,0,0.0
+Male,22,Middle class,In a Relationship,Unmarried,Bachelor,5,3.25,Yes,Normal,15862,Dhaka,0,0,0.0
+Female,20,Middle class,In a Relationship,Unmarried,Family,2,3.3,Yes,Good,16234,Dhaka,0,0,0.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,5,3.68,Yes,Abnormal,7752,Barisal,1,1,1.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,7,3.56,Yes,Normal,5000,Mymensingh,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,3.8,Yes,Normal,12900,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.12,Yes,Abnormal,10900,Dhaka,1,1,1.0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,2,2.56,Yes,Normal,19751,Chittagong,0,0,0.0
+Female,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.55,Yes,Good,5000,Chittagong,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,3,4.0,Yes,Abnormal,17167,Dhaka,1,1,1.0
+Male,26,Middle class,Single,Unmarried,Family,12,3.51,Yes,Normal,26000,Chittagong,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,3,3.49,No,Good,4700,Dhaka,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Family,1,3.89,No,Normal,1000,Sylhet,0,0,0.0
+Male,19,Middle class,Single,Unmarried,Bachelor,5,3.4,Yes,Normal,13312,Dhaka,0,0,0.0
+Female,24,Middle class,Single,Unmarried,Family,8,2.65,Yes,Normal,10971,Rangpur,0,0,0.0
+Female,21,Rich class,In a Relationship,Married,Family,5,3.43,Yes,Normal,7700,Khulna,0,0,0.0
+Female,25,Rich class,In a Relationship,Unmarried,Bachelor,6,3.4,No,Critical,25000,Rangpur,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.0,No,Good,8500,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.05,Yes,Normal,12800,Sylhet,0,0,0.0
+Female,21,Lower Middle class,In a Relationship,Married,Bachelor,5,3.55,No,Abnormal,9500,Rangpur,0,0,0.0
+Female,26,Lower Middle class,In a Relationship,Married,Bachelor,7,3.75,No,Normal,8401,Khulna,0,0,0.0
+Female,20,Middle class,Single,Unmarried,Family,1,3.38,Yes,Critical,11143,Dhaka,1,1,1.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,8,3.68,Yes,Abnormal,8500,Barisal,1,1,1.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,10,2.65,Yes,Abnormal,5900,Rangpur,1,1,1.0
+Male,25,Middle class,Single,Unmarried,Family,8,3.01,Yes,Abnormal,17717,Dhaka,1,1,1.0
+Male,19,Middle class,Complicated,Unmarried,Family,2,3.5,Yes,Normal,11720,Chittagong,0,0,0.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,8,3.89,No,Normal,6900,Chittagong,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.21,Yes,Normal,8400,Dhaka,0,0,0.0
+Male,25,Rich class,In a Relationship,Married,Family,12,4.0,Yes,Normal,20197,Khulna,0,0,0.0
+Male,24,Middle class,Single,Unmarried,Bachelor,4,3.67,Yes,Normal,10792,Khulna,0,0,0.0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,5,3.5,No,Critical,14971,Mymensingh,1,1,1.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,7,3.21,No,Normal,11317,Khulna,0,0,0.0
+Female,24,Rich class,Single,Unmarried,Family,7,3.9,No,Critical,24829,Dhaka,1,1,1.0
+Female,22,Middle class,Single,Unmarried,Bachelor,8,3.66,Yes,Normal,16357,Rajshahi,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,4,3.3,Yes,Critical,16000,Rajshahi,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,5,2.53,Yes,Good,9200,Mymensingh,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,6,2.94,No,Critical,5600,Dhaka,1,1,1.0
+Male,21,Middle class,Single,Unmarried,Family,11,2.59,No,Good,10585,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,6,2.9,Yes,Good,3400,Rajshahi,0,0,0.0
+Female,20,Middle class,Single,Unmarried,Family,5,3.59,Yes,Normal,12000,Barisal,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,6,2.98,Yes,Critical,15585,Khulna,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,3,3.71,Yes,Good,3950,Dhaka,0,0,0.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,9,3.7,Yes,Good,7103,Sylhet,0,0,0.0
+Male,22,Rich class,Single,Unmarried,Bachelor,2,3.89,Yes,Good,20728,Khulna,0,0,0.0
+Female,25,Rich class,Single,Unmarried,Family,3,3.27,Yes,Abnormal,21000,Barisal,0,0,0.0
+Female,19,Rich class,In a Relationship,Unmarried,Family,5,2.5,Yes,Good,26279,Dhaka,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,6,3.43,Yes,Critical,10261,Dhaka,1,1,1.0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,5,3.3,No,Good,15915,Chittagong,0,0,0.0
+Female,26,Lower Middle class,In a Relationship,Unmarried,Bachelor,6,2.8,Yes,Abnormal,8679,Rajshahi,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,3.15,Yes,Good,7100,Dhaka,0,0,0.0
+Male,23,Lower Middle class,Complicated,Unmarried,Bachelor,7,3.7,Yes,Good,9500,Khulna,0,0,0.0
+Female,24,Lower Middle class,In a Relationship,Unmarried,Bachelor,2,3.25,No,Good,4717,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,3,3.29,No,Abnormal,6000,Mymensingh,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.23,Yes,Abnormal,10400,Sylhet,1,1,1.0
+Male,20,Rich class,Single,Unmarried,Bachelor,8,3.0,No,Abnormal,24652,Rajshahi,0,0,0.0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,5,3.57,Yes,Abnormal,19425,Dhaka,0,0,0.0
+Female,23,Rich class,Single,Unmarried,Bachelor,6,3.45,Yes,Normal,23576,Chittagong,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,2.7,Yes,Good,12400,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,10,2.59,Yes,Abnormal,7400,Rangpur,1,1,1.0
+Male,25,Middle class,Single,Unmarried,Bachelor,9,2.77,No,Good,9100,Rangpur,0,0,0.0
+Male,19,Middle class,Single,Unmarried,Bachelor,8,3.5,Yes,Normal,14412,Khulna,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Family,2,3.57,Yes,Normal,7165,Rangpur,0,0,0.0
+Female,21,Middle class,Single,Unmarried,Bachelor,2,3.0,Yes,Abnormal,12608,Khulna,1,1,1.0
+Male,20,Lower Middle class,In a Relationship,Unmarried,Bachelor,2,3.76,Yes,Normal,20000,Chittagong,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Family,9,2.7,No,Normal,5300,Dhaka,1,1,1.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,2,3.62,Yes,Good,7574,Sylhet,0,0,0.0
+Male,28,Middle class,In a Relationship,Unmarried,Bachelor,6,3.0,Yes,Normal,18187,Rangpur,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Family,9,3.2,No,Abnormal,14625,Dhaka,1,1,1.0
+Male,27,Middle class,Single,Unmarried,Bachelor,11,3.78,Yes,Normal,17237,Barisal,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,5,2.9,Yes,Critical,12200,Dhaka,1,1,1.0
+Female,20,Rich class,Single,Unmarried,Bachelor,2,3.98,Yes,Good,28089,Sylhet,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,2,3.69,Yes,Abnormal,6600,Mymensingh,1,1,1.0
+Male,24,Lower Middle class,In a Relationship,Unmarried,Bachelor,9,3.65,No,Normal,2647,Rajshahi,0,0,0.0
+Female,25,Middle class,Complicated,Married,Family,3,2.93,No,Abnormal,16882,Rangpur,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,7,3.96,Yes,Normal,4800,Dhaka,0,0,0.0
+Female,27,Lower Middle class,Complicated,Married,Family,8,3.48,Yes,Good,4680,Rajshahi,0,0,0.0
+Male,24,Middle class,Single,Unmarried,Family,6,3.5,Yes,Normal,5000,Sylhet,0,0,0.0
+Female,27,Middle class,Single,Unmarried,Bachelor,0,3.2,No,Normal,25000,Dhaka,0,0,0.0
+Male,23,Lower Middle class,In a Relationship,Unmarried,Bachelor,11,2.76,Yes,Normal,7900,Dhaka,0,0,0.0
+Male,20,Middle class,Single,Married,Bachelor,3,3.74,Yes,Normal,17841,Khulna,0,0,0.0
+Female,24,Middle class,Complicated,Unmarried,Family,9,3.57,Yes,Good,14806,Sylhet,0,0,0.0
+Female,23,Rich class,Complicated,Married,Family,3,4.0,Yes,Normal,10000,Sylhet,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Bachelor,7,3.78,No,Normal,7000,Mymensingh,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Family,4,3.42,Yes,Critical,7000,Rajshahi,1,1,1.0
+Male,23,Lower Middle class,In a Relationship,Married,Family,8,3.75,Yes,Abnormal,10000,Dhaka,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Family,6,3.13,No,Normal,7400,Chittagong,1,1,1.0
+Male,21,Middle class,Single,Unmarried,Bachelor,3,3.26,Yes,Normal,13007,Rangpur,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Family,8,3.0,No,Normal,8500,Chittagong,1,1,1.0
+Female,22,Middle class,Single,Unmarried,Bachelor,8,3.43,Yes,Critical,11500,Chittagong,1,1,1.0
+Female,20,Lower Middle class,Single,Unmarried,Bachelor,4,3.89,Yes,Critical,1875,Dhaka,1,1,1.0
+Male,21,Rich class,Single,Married,Bachelor,5,3.29,No,Normal,20505,Rajshahi,0,0,0.0
+Female,21,Lower Middle class,Single,Unmarried,Family,5,3.9,No,Normal,5000,Rangpur,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.21,Yes,Normal,4746,Rajshahi,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.53,Yes,Good,6800,Chittagong,0,0,0.0
+Male,24,Middle class,Single,Unmarried,Bachelor,8,3.77,No,Critical,13358,Sylhet,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.95,Yes,Good,9875,Khulna,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,2,3.89,Yes,Critical,4496,Rajshahi,1,1,1.0
+Female,21,Rich class,In a Relationship,Unmarried,Bachelor,5,3.22,Yes,Good,21114,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,8,2.95,No,Good,7800,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Family,8,2.5,Yes,Good,11526,Chittagong,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.09,Yes,Normal,16000,Dhaka,0,0,0.0
+Female,28,Lower Middle class,In a Relationship,Unmarried,Bachelor,7,3.6,No,Critical,9531,Dhaka,1,1,1.0
+Female,21,Middle class,Single,Unmarried,Family,8,3.53,Yes,Abnormal,12006,Dhaka,1,1,1.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,8,3.5,Yes,Normal,11302,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.77,Yes,Normal,4250,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,7,3.69,Yes,Good,11200,Sylhet,0,0,0.0
+Female,17,Middle class,Single,Unmarried,Bachelor,1,3.5,No,Good,13455,Rangpur,0,0,0.0
+Female,18,Lower Middle class,Single,Married,Family,7,3.82,Yes,Abnormal,8463,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,9,3.79,Yes,Critical,9100,Mymensingh,1,1,1.0
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,5,3.86,Yes,Normal,9658,Khulna,0,0,0.0
+Female,24,Lower Middle class,Single,Unmarried,Bachelor,6,3.87,Yes,Critical,2204,Barisal,1,1,1.0
+Female,23,Rich class,In a Relationship,Unmarried,Family,6,2.9,Yes,Abnormal,7557,Rangpur,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,3.05,Yes,Normal,7200,Sylhet,0,0,0.0
+Female,20,Rich class,Single,Unmarried,Bachelor,9,3.89,No,Good,26000,Rangpur,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,7,2.47,Yes,Normal,9200,Rangpur,0,0,0.0
+Female,28,Middle class,Complicated,Unmarried,Family,12,3.7,Yes,Good,16800,Dhaka,0,0,0.0
+Female,20,Rich class,Single,Unmarried,Family,4,3.21,Yes,Normal,29000,Mymensingh,0,0,0.0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,7,3.89,Yes,Normal,11804,Dhaka,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,5,3.47,No,Abnormal,11229,Dhaka,1,1,1.0
+Male,20,Middle class,Single,Married,Bachelor,9,3.0,No,Abnormal,19681,Khulna,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,4,3.45,No,Critical,8125,Chittagong,1,1,1.0
+Female,26,Middle class,Single,Unmarried,Family,7,3.89,Yes,Good,14109,Sylhet,0,0,0.0
+Female,18,Middle class,In a Relationship,Unmarried,Family,4,2.66,Yes,Critical,15000,Barisal,1,1,1.0
+Female,24,Lower Middle class,Single,Unmarried,Family,9,2.82,Yes,Good,5800,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.33,No,Normal,6900,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,8,3.45,Yes,Good,8300,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,3.79,Yes,Good,8900,Sylhet,0,0,0.0
+Female,20,Middle class,Single,Unmarried,Bachelor,4,3.61,Yes,Good,19425,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,4,3.23,No,Good,10000,Rajshahi,0,0,0.0
+Male,19,Middle class,Single,Unmarried,Family,0,3.67,Yes,Abnormal,12026,Dhaka,1,1,1.0
+Female,25,Rich class,Single,Unmarried,Bachelor,6,3.0,Yes,Critical,21406,Rajshahi,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,3,3.52,Yes,Abnormal,6200,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.91,Yes,Normal,3200,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,3.11,Yes,Normal,4200,Sylhet,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,5,3.12,Yes,Good,7400,Sylhet,0,0,0.0
+Female,24,Middle class,In a Relationship,Unmarried,Family,6,2.63,Yes,Abnormal,4600,Sylhet,0,0,0.0
+Male,23,Lower Middle class,Single,Unmarried,Bachelor,5,3.48,Yes,Critical,6598,Rangpur,1,1,1.0
+Male,21,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,3.5,No,Normal,9859,Chittagong,0,0,0.0
+Female,21,Middle class,Single,Married,Family,8,2.82,No,Abnormal,14649,Sylhet,1,0,0.0
+Male,25,Rich class,In a Relationship,Unmarried,Bachelor,6,3.94,No,Normal,3000,Mymensingh,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,4,3.78,Yes,Abnormal,18533,Dhaka,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,7,3.6,No,Normal,4800,Dhaka,0,0,0.0
+Female,26,Rich class,In a Relationship,Married,Family,10,3.24,Yes,Normal,19000,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,4,2.94,No,Normal,8100,Dhaka,0,0,0.0
+Female,21,Middle class,In a Relationship,Unmarried,Bachelor,1,3.89,No,Normal,1500,Dhaka,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Family,2,4.0,Yes,Abnormal,18742,Dhaka,1,1,1.0
+Female,25,Middle class,Single,Unmarried,Family,7,3.83,Yes,Good,7034,Dhaka,0,0,0.0
+Female,25,Middle class,Single,Unmarried,Family,11,2.9,Yes,Normal,7805,Dhaka,0,0,0.0
+Male,20,Lower Middle class,Single,Unmarried,Bachelor,2,3.12,Yes,Critical,6567,Rajshahi,1,1,1.0
+Female,25,Rich class,In a Relationship,Married,Bachelor,11,3.58,Yes,Normal,25000,Mymensingh,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.5,Yes,Normal,7100,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,3.15,Yes,Abnormal,6900,Barisal,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.19,Yes,Normal,8850,Dhaka,0,0,0.0
+Male,25,Lower Middle class,Single,Unmarried,Bachelor,8,3.8,No,Critical,9484,Sylhet,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,3,3.06,Yes,Normal,4100,Dhaka,0,0,0.0
+Male,28,Lower Middle class,In a Relationship,Married,Bachelor,2,3.0,No,Normal,5016,Rajshahi,0,0,0.0
+Male,20,Lower Middle class,In a Relationship,Unmarried,Bachelor,2,3.6,Yes,Good,4373,Rajshahi,0,0,0.0
+Male,23,Middle class,In a Relationship,Unmarried,Bachelor,8,3.98,Yes,Abnormal,18126,Sylhet,0,0,0.0
+Female,28,Middle class,Single,Married,Family,12,3.67,Yes,Critical,19000,Mymensingh,1,1,1.0
+Female,23,Middle class,In a Relationship,Married,Family,5,3.89,Yes,Good,13389,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,11,3.94,Yes,Critical,6700,Rangpur,1,1,1.0
+Female,25,Middle class,In a Relationship,Married,Family,5,3.71,Yes,Normal,3300,Dhaka,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,11,3.43,Yes,Good,5300,Rangpur,0,0,0.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,6,3.54,Yes,Normal,4900,Mymensingh,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,2,3.46,No,Normal,15439,Khulna,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,4,3.95,Yes,Good,9700,Sylhet,0,0,0.0
+Male,20,Middle class,In a Relationship,Unmarried,Bachelor,3,3.57,No,Abnormal,11918,Sylhet,0,0,0.0
+Male,27,Middle class,Single,Unmarried,Family,5,3.0,No,Good,4796,Khulna,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,3,3.71,No,Normal,3400,Dhaka,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,4,3.5,Yes,Critical,15005,Mymensingh,1,1,1.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,2,2.55,Yes,Abnormal,3164,Rajshahi,1,1,1.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.71,No,Normal,6800,Dhaka,0,0,0.0
+Female,22,Middle class,In a Relationship,Unmarried,Bachelor,5,3.55,No,Normal,6000,Khulna,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.29,Yes,Good,6400,Sylhet,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,4,3.52,Yes,Normal,6900,Dhaka,0,0,0.0
+Female,20,Lower Middle class,In a Relationship,Unmarried,Bachelor,5,2.39,Yes,Abnormal,4500,Dhaka,0,0,0.0
+Female,18,Lower Middle class,In a Relationship,Unmarried,Family,2,3.67,Yes,Good,43,Barisal,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,4,3.75,Yes,Abnormal,9900,Sylhet,1,1,1.0
+Female,24,Middle class,Single,Unmarried,Bachelor,9,3.8,Yes,Normal,17244,Chittagong,0,0,0.0
+Female,23,Lower Middle class,Single,Unmarried,Bachelor,6,3.75,No,Good,8500,Rangpur,0,0,0.0
+Female,20,Middle class,In a Relationship,Unmarried,Bachelor,4,3.23,No,Good,12219,Chittagong,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.9,Yes,Good,13000,Dhaka,0,0,0.0
+Male,20,Middle class,Single,Married,Bachelor,8,3.0,Yes,Abnormal,15091,Dhaka,0,0,0.0
+Female,23,Lower Middle class,In a Relationship,Married,Family,9,3.75,Yes,Critical,8500,Dhaka,1,1,1.0
+Female,23,Lower Middle class,Single,Separated,Bachelor,6,3.99,No,Good,645,Chittagong,0,0,0.0
+Male,22,Lower Middle class,Single,Unmarried,Bachelor,10,3.49,Yes,Abnormal,4500,Rangpur,1,1,1.0
+Female,25,Middle class,In a Relationship,Unmarried,Family,5,2.6,Yes,Abnormal,18956,Khulna,0,0,0.0
+Female,23,Lower Middle class,Complicated,Separated,Family,3,3.65,Yes,Normal,9000,Dhaka,0,0,0.0
+Male,21,Middle class,Single,Unmarried,Bachelor,6,3.69,Yes,Good,12000,Dhaka,0,0,0.0
+Female,21,Middle class,In a Relationship,Married,Family,5,3.2,Yes,Critical,12853,Rajshahi,1,1,1.0
+Male,25,Middle class,Complicated,Unmarried,Family,5,3.66,No,Abnormal,17000,Dhaka,0,0,0.0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,6,3.76,No,Good,11275,Chittagong,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,6,3.54,Yes,Normal,10408,Dhaka,0,0,0.0
+Female,25,Middle class,In a Relationship,Married,Family,6,3.9,Yes,Normal,8600,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,2.89,Yes,Critical,8200,Sylhet,1,1,1.0
+Male,21,Middle class,Single,Married,Bachelor,9,3.0,No,Abnormal,16866,Barisal,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,8,3.67,Yes,Good,8300,Sylhet,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,9,3.58,Yes,Good,5000,Rajshahi,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,3,3.55,Yes,Normal,7700,Sylhet,0,0,0.0
+Female,24,Middle class,In a Relationship,Unmarried,Bachelor,8,3.88,No,Abnormal,14365,Rajshahi,0,0,0.0
+Male,28,Middle class,Single,Unmarried,Family,1,3.47,No,Normal,10618,Rangpur,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,8,3.8,No,Critical,16316,Khulna,1,1,1.0
+Male,23,Middle class,Single,Unmarried,Bachelor,6,3.0,Yes,Good,9800,Sylhet,0,0,0.0
+Male,23,Middle class,Complicated,Married,Bachelor,2,3.44,No,Normal,18027,Chittagong,0,0,0.0
+Female,18,Lower Middle class,Single,Unmarried,Family,6,3.6,Yes,Abnormal,6801,Sylhet,1,1,1.0
+Female,21,Rich class,In a Relationship,Unmarried,Bachelor,6,3.2,Yes,Normal,25698,Rajshahi,0,0,0.0
+Male,26,Middle class,Single,Unmarried,Bachelor,5,3.75,Yes,Normal,5000,Rangpur,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,2.81,No,Abnormal,5000,Barisal,1,1,1.0
+Female,23,Middle class,In a Relationship,Unmarried,Family,6,3.49,Yes,Normal,6000,Sylhet,0,0,0.0
+Male,20,Middle class,Single,Unmarried,Bachelor,5,3.64,Yes,Critical,17749,Khulna,1,1,1.0
+Male,25,Middle class,Single,Unmarried,Family,3,3.59,No,Normal,13000,Sylhet,0,0,0.0
+Male,25,Middle class,Single,Unmarried,Bachelor,9,3.27,Yes,Critical,8900,Barisal,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Family,8,3.58,Yes,Normal,9500,Chittagong,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,7,3.72,No,Normal,15925,Dhaka,0,0,0.0
+Female,23,Middle class,In a Relationship,Unmarried,Bachelor,1,3.56,Yes,Normal,13619,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,4,2.92,No,Good,7400,Khulna,0,0,0.0
+Female,20,Middle class,In a Relationship,Married,Bachelor,2,3.89,Yes,Abnormal,10638,Chittagong,0,0,0.0
+Female,26,Lower Middle class,In a Relationship,Separated,Family,6,3.0,No,Normal,6750,Rajshahi,0,0,0.0
+Male,24,Rich class,Complicated,Separated,Bachelor,7,3.22,No,Good,20578,Rajshahi,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,11,3.15,Yes,Normal,8100,Barisal,0,0,0.0
+Female,20,Lower Middle class,In a Relationship,Unmarried,Family,5,3.6,Yes,Critical,3000,Chittagong,1,1,1.0
+Female,25,Middle class,In a Relationship,Separated,Family,10,3.8,Yes,Good,11029,Khulna,0,0,0.0
+Male,23,Middle class,In a Relationship,Married,Bachelor,7,3.49,Yes,Good,4000,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,7,3.82,Yes,Normal,18523,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,5,3.83,Yes,Good,9000,Dhaka,0,0,0.0
+Male,21,Middle class,Single,Married,Bachelor,6,3.55,Yes,Abnormal,16901,Dhaka,0,0,0.0
+Male,22,Rich class,Single,Unmarried,Family,5,3.21,Yes,Critical,22000,Dhaka,1,1,1.0
+Male,24,Lower Middle class,Single,Unmarried,Bachelor,1,3.23,Yes,Normal,7900,Mymensingh,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.5,Yes,Normal,11600,Dhaka,0,0,0.0
+Male,20,Middle class,Single,Married,Bachelor,7,3.0,Yes,Normal,12881,Dhaka,0,0,0.0
+Female,18,Middle class,In a Relationship,Unmarried,Bachelor,3,3.6,No,Normal,3000,Dhaka,0,0,0.0
+Male,27,Lower Middle class,Complicated,Unmarried,Family,10,3.28,Yes,Good,3422,Rajshahi,0,0,0.0
+Male,19,Rich class,Single,Unmarried,Family,5,3.33,Yes,Critical,20000,Dhaka,1,1,1.0
+Male,20,Middle class,Single,Unmarried,Family,2,3.9,No,Abnormal,13512,Khulna,1,1,1.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,2,3.31,Yes,Normal,1950,Dhaka,0,0,0.0
+Male,23,Middle class,Single,Unmarried,Bachelor,2,3.75,No,Critical,13222,Khulna,1,1,1.0
+Male,18,Lower Middle class,Single,Unmarried,Family,3,3.8,Yes,Normal,672,Khulna,0,0,0.0
+Female,24,Middle class,In a Relationship,Unmarried,Family,8,3.65,Yes,Critical,27000,Rajshahi,1,1,1.0
+Male,22,Middle class,Complicated,Unmarried,Bachelor,4,3.46,Yes,Normal,10621,Dhaka,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,6,3.2,Yes,Good,8800,Dhaka,0,0,0.0
+Male,22,Middle class,Single,Unmarried,Bachelor,8,3.76,Yes,Normal,11164,Dhaka,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,6,2.64,Yes,Critical,9200,Khulna,1,1,1.0
+Female,22,Rich class,In a Relationship,Unmarried,Family,6,3.48,Yes,Normal,7862,Sylhet,0,0,0.0
+Female,23,Middle class,Single,Unmarried,Family,4,2.51,No,Normal,3400,Dhaka,0,0,0.0
+Female,18,Middle class,In a Relationship,Unmarried,Family,3,3.8,Yes,Normal,5000,Mymensingh,0,0,0.0
+Male,21,Lower Middle class,Single,Unmarried,Bachelor,8,3.53,Yes,Normal,3050,Dhaka,0,0,0.0
+Female,23,Rich class,In a Relationship,Unmarried,Bachelor,7,3.77,No,Normal,20000,Rangpur,0,0,0.0
